@@ -1,0 +1,7 @@
+History.md
+LICENSE.txt
+README.md
+lib/rubygems/datadir.rb
+spec/rubygems/datadir_nousing_spec.rb
+spec/rubygems/datadir_using_spec.rb
+spec/spec_helper.rb
