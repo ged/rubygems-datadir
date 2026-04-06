@@ -1,7 +1,7 @@
 # rubygems-datadir
 
 home
-: https://hg.sr.ht/~ged/rubygems-datadir
+: https://sr.ht/~ged/rubygems-datadir
 
 code
 : https://hg.sr.ht/~ged/rubygems-datadir
@@ -15,7 +15,18 @@ docs
 
 ## Description
 
+Restores Rubygems datadirs. This is a set of refinements that restore the "datadir" functionality of Rubygems, which was deprecated and slated for removal in an upcoming (minor) version.
 
+I use this functionality extensively in a number of my gems, as [do a number of other Ruby projects](https://github.com/search?q=Gem.datadir+language%3Aruby&type=code), so I'm a bit baffled as to why it was deprecated, but that's the beauty of Ruby I suppose; you can always just add it back where you need it.
+
+### Usage
+
+This gem contains refinements that restore the removed functionality, so to keep your code from breaking, just add the following to any files that use that API:
+
+    require 'rubygems/datadir'
+    using Gem::DataDirRefinements
+
+This restores both `Gem.datadir` and `Gem::Specification#datadir`.
 
 
 ## Prerequisites
